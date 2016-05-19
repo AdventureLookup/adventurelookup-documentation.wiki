@@ -12,7 +12,7 @@ A preliminary development team has been assembled and we are hard at work gettin
 
 - Python 3.5
 - Django 1.9
-- PostgresQL
+- PostgreSQL
 - Docker
 
 We hope to have a quick "Get started" guide up and running along with the skeleton framework for the site so you can start developing right away. Once we have that ready, we invite everyone to fork and send pull requests with improvements, new features and more - we'll have a separate document with "Wanted Features", but if you have something awesome you think we need, start an issue and we'll take it from there.
