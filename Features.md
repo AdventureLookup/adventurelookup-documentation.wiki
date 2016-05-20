@@ -6,7 +6,7 @@
 
     - Can register and log-in
 
-    - Can add new adventures from WotC or Dragon Magazine
+    - Can add new adventures from official sources
 
  - Moderators
 
