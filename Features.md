@@ -24,7 +24,7 @@
 
     - Can suggest edits to existing adventures to add different elements
 
-    - I want to be able to report Adventures with inappropriate content
+    - Can report Adventures with inappropriate content
 
  - Moderators
 
