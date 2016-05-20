@@ -28,14 +28,18 @@
 
  - Moderators
 
-    - 
+    - Can review a queue of suggested edits to existing adventured
 
 # Could (not that important, but useful)
 
  - A system to rate adventures
+
     - 1-5 Stars
+
     - 1-10
+
     - Upvote/Downvote
+
     - Github-style star
 
  - A commenting system
@@ -50,9 +54,7 @@
 
     - Can edit / delete comments made by this user
 
-    - Can view a dashboard with a list of my comments, Adventures, and favorited items
-
-    - Can see previous revisions of adventures, similar to how one can on a Wiki.
+    - Can view a dashboard with a list of user activities
 
  - Moderators
 
@@ -69,5 +71,7 @@
  - A compendium of monsters that adventures can link into
 
  - A compendium of unique items that adventures can link into
+
+ - Can see previous revisions of adventures, similar to how one can on a Wiki.
 
  - Localization
