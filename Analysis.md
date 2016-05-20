@@ -15,8 +15,9 @@ A collection of Adventures may be combined to form a **Storyline**.  For example
 The DMG [2] outlines two (but not limited to) broad **Types** of Adventures: Location based and Event based.  These **Types** are given variety by changing style (such as Mysteries) or adding flavor with Twists, Intrigue, and Side Quests.
 The Conclusion of an Adventure may have multiple Outcomes, resulting from various Complications and Decisions.
 
-“If I was to breakdown an adventure using a Sly Flourish style approach, it consists of: Setting > Adventure Outline > Combat Encounters > NPCs >  Flavor Text > Illustrated Player Aides > Maps > Calculated Loot > Calculated XP > Skill Challenges > Puzzles”
-- Grant Ellis
+>If I was to breakdown an adventure using a Sly Flourish style approach, it consists of: Setting > Adventure Outline > Combat Encounters > NPCs >  Flavor Text > Illustrated Player Aides > Maps > Calculated Loot > Calculated XP > Skill Challenges > Puzzles
+
+Grant Ellis
 
 It also becomes necessary to examine how the adventure components differ between editions of Dungeons and Dragons. While Wizards has provided a conversion guideline doc, we may very well need to identify the universal components as well as any edition specific variations.
 
