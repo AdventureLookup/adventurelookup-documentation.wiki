@@ -1,62 +1,68 @@
 # Must (be included upon release)
 
- - Searching for Adventures based on various requirements such as monsters, setting, and level
-
- - Adding Adventures from WotC or Dragon Magazine
+ - Basic search for Adventures across all fields such as monsters, setting, and level
 
  - User Accounts
 
-    - Registration and log-in
+    - Can register and log-in
 
-    - I want to be able to add new Adventures
+    - Can add new adventures from WotC or Dragon Magazine
 
  - Moderators
 
-    - I want to be able to edit existing Adventures
+    - Can edit existing Adventures
 
-    - I want to be able to delete existing Adventures
+    - Can delete existing Adventures
 
-    - I want to be able to ban non-admin users
-
-    - I want to be able to delete the comments of non-admin users (if comments are implemented)
-
-    - I want to be able to view a queue of reported comments that may need my attention
+    - Can ban standard users
 
 # Should (be included to make things more smooth)
 
- - Users upload their own adventures into the system
+ - Advanced search based on specific requirements
 
- - Some form of curation to ensure quality of indexed adventures
+ - User Accounts
+
+    - Can suggest edits to existing adventures to add different elements
+
+    - I want to be able to report Adventures with inappropriate content
+
+ - Moderators
+
+    - 
 
 # Could (not that important, but useful)
 
  - A system to rate adventures
+    - 1-5 Stars
+    - 1-10
+    - Upvote/Downvote
+    - Github-style star
 
-    - I want searches to have some fuzzy logic, so that if an adventure meets most of my criteria, but not all, it may still show up.
+ - A commenting system
+
+ - Searches implement fuzzy logic, so that  adventures meeting most of my criteria may also be returned.
 
  - User Accounts
 
-    - I want to be able to rate existing Adventures ( 1-5 Stars? 1-10? Upvote/downvote? Github-style star? )
+    - Can leave comments under existing Adventures
 
-    - I want to be able to leave comments under existing Adventures
+    - Can reply to comments
 
-    - I want to be able to reply to comments
+    - Can edit / delete comments made by this user
 
-    - I want to be able to edit / delete my own comments
+    - Can view a dashboard with a list of my comments, Adventures, and favorited items
 
-    - I want to be able to edit existing adventures to add different elements
+    - Can see previous revisions of adventures, similar to how one can on a Wiki.
 
-    - I want to be able to report Adventures or comments with inappropriate content
+ - Moderators
 
-    - I want to be able to view a dashboard with a list of my comments, Adventures, and favorited items
+    - Can review a queue of reported comments that may need to be edited
 
-    - I want to be able to see previous revisions of adventures, similar to how one can on a Wiki.
+    - Can delete the comments of standard users
 
- - As a visitor, I want to browse by Top Adventures, Newest Adventures, etc
+ - Browse by tags (Top Adventures, Newest Adventures, etc.)
 
- - As a visitor, I want to see a list of "Featured Adventures" on the landing page
-
- - As a visitor, I want to see a simple landing page with a search bar and 'advanced search option'
+ - Featured Adventures
 
 # Would (if there’s time)
 
