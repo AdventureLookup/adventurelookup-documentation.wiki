@@ -6,7 +6,7 @@
 
 “_…useful to a DM…_” This may be obvious, but the goal is to make the DM’s life easier. We’re not here to serve the adventure we’re here to serve the DM. When we think about how to present or implement something, DM usefulness is the arbiter. Fidelity to the adventure may be important, but not if it gets in the way of making the DM’s life easier.
 
-“_…built on some version of the D&D rules.” Obviously this includes every edition of D&D. But it also includes Pathfinder, which is good because Paizo has produced a colossal amount of high-quality adventure content all of which has high potential for any Dungeon Master of any edition of D&D. Savage Worlds? Much less so.
+“_…built on some version of the D&D rules._” Obviously this includes every edition of D&D. But it also includes Pathfinder, which is good because Paizo has produced a colossal amount of high-quality adventure content all of which has high potential for any Dungeon Master of any edition of D&D. Savage Worlds? Much less so.
 
 ##The Current List
 
