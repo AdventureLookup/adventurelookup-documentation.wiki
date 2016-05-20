@@ -35,6 +35,7 @@
 2. System removes any records of terms under the criteria, and removes the criteria from display
 
 **Alternative flow 2f: Popular Search Terms by Category**
+
 1. User selects from popular criteria in certain categories
 2. Return to Core Step 2
 
