@@ -50,24 +50,24 @@ In cases where multiple user authorization levels are mentioned it relates to wh
 
 Possible adventure search parameters:
 
-- **query**: Free form search
-- **page**: Pagination (default 1)
-- **title**: Search for titles containing *value*
-- **publisher**: Limit to specific publisher (hardcoded list?)
-- **edition**: Limit search to a specific D&D Edition
-- **setting**: Limit search to a specific setting (hardcoded list?)
-- **pub_year/month**: Limit to adventures published in the specific year (optionally specific month as well)
-- **level**: Limit to adventures where *level* is within the minlvl / maxlvl for the adventure.
-- **maxlvl/minlvl**: Limit to adventures that have an exact maxlvl and/or minlvl.
-- **sessions**: Expected number of sessions to complete (on average).
-- **hours**: Expected number of hours to complete (on average).
-- **maps**: Limit search to adventures with maps
-- **art**: Limit search to adventures with art
-- **artist**: Search for artist names containing *value*
-- **rating**: Limit search to adventures with minimum rating *value*
-- **alignment**: Limit adventures to those where PCs are expected to be of alignment *value*
-- **locale**: Limit to adventures within this locale *value* (ie. Underdark, Urban, Cave, etc.)
-- **magic**: Limit to adventures that match this *value* (ie. High Magic, Low Magic, No Magic)
-- **series**: Limit to adventures that are part of a series
-- **theme**: Limit to adventures with a specific theme (Haunted, Mystery, Exploration, etc.)
-- **pctemplates**:: Limit to adventures that has pre-made player characters
+- **query**: String - Free form search
+- **page**: Integer - Pagination (default 1)
+- **title**: String - Search for titles containing *value*
+- **publisher**: String - Limit to specific publisher (hardcoded list?)
+- **edition**: String - Limit search to a specific D&D Edition
+- **setting**: String - Limit search to a specific setting (hardcoded list?)
+- **pub_year/month**: Integer /Date? - Limit to adventures published in the specific year (optionally specific month as well)
+- **level**: Integer - Limit to adventures where *level* is within the minlvl / maxlvl for the adventure.
+- **maxlvl/minlvl**: Integer - Limit to adventures that have an exact maxlvl and/or minlvl.
+- **sessions**: Integer - Expected number of sessions to complete (on average).
+- **hours**: Integer - Expected number of hours to complete (on average).
+- **maps**: Boolean - Limit search to adventures with maps
+- **art**: Boolean - Limit search to adventures with art
+- **artist**: String - Search for artist names containing *value*
+- **rating**: Integer - Limit search to adventures with minimum rating *value*
+- **alignment**: String - Limit adventures to those where PCs are expected to be of alignment *value*
+- **locale**: String - Limit to adventures within this locale *value* (ie. Underdark, Urban, Cave, etc.)
+- **magic**: String - Limit to adventures that match this *value* (ie. High Magic, Low Magic, No Magic)
+- **series**: Boolean - Limit to adventures that are part of a series
+- **theme**: String - Limit to adventures with a specific theme (Haunted, Mystery, Exploration, etc.)
+- **pctemplates**:: Boolean - Limit to adventures that has pre-made player characters
