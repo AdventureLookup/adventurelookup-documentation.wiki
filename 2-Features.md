@@ -1,3 +1,8 @@
+1. [Must (be included upon release)](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/2-Features#must-be-included-upon-release)
+2. [Should (be included to make things more smooth)](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/2-Features#should-be-included-to-make-things-more-smooth)
+3. [Could (not that important, but useful)](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/2-Features#could-not-that-important-but-useful)
+4. [Would (if there’s time)](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/2-Features#would-if-theres-time)
+
 # Must (be included upon release)
 
  - Basic search for Adventures across all fields such as monsters, setting, and level
