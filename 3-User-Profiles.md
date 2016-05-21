@@ -1,3 +1,15 @@
+1. [Matthew Mercer](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/3-User-Profiles#matthew-mercer)
+2. [Lucy Swift](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/3-User-Profiles#lucy-swift)
+3. [Dietrich Kopf](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/3-User-Profiles#dietrich-kopf)
+4. [Jerry Smith](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/3-User-Profiles#jerry-smith)
+5. [Sally Jenkins](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/3-User-Profiles#sally-jenkins)
+6. [Catt Moleville](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/3-User-Profiles#catt-moleville)
+7. [Newt Bee ](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/3-User-Profiles#newt-bee-)
+8. [Advik Patel ](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/3-User-Profiles#advik-patel-)
+9. [Karen Holmes ](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/3-User-Profiles#karen-holmes-)
+10. [Barry Miles](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/3-User-Profiles#barry-miles)
+11. [Ross Noble](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/3-User-Profiles#ross-noble)
+
 Actors below are examples of the different types of users of AdventureLookup.com, with the different needs that they will bring. Broadly users that we need to concern ourselves with fall into the roles of Content Contributor, Adventure Consumer or Moderator. Other personas of note may be the website Owner, website SysAdmin, a Publisher or Author, or a D&D Player. For the most part these personas are relevant to this design through how they engage with the roles we’re concerning ourselves with, and where they don’t their needs are not necessarily relevant to this system.
 
 #### Matthew Mercer
