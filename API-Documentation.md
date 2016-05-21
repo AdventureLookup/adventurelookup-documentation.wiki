@@ -1,3 +1,6 @@
+1. [User types](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/API-Documentation#user-types)
+2. [Endpoints](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/API-Documentation#endpoints)
+
 This is a preliminary proposal based on http://pastebin.com/5quWjita and is intended as a starting point for discussion and initial development.
 
 # User types
