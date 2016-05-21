@@ -1,3 +1,9 @@
+1. [General Search [Must]](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/4-User-Journey#general-search-must)
+2. [Advanced Adventure Search [Should]](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/4-User-Journey#advanced-adventure-search-should)
+3. [Add new Adventure (Started - Incomplete) [Must]](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/4-User-Journey#add-new-adventure-started---incomplete-must)
+4. [Add info to existing Adventure (Started - Incomplete) [Must]](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/4-User-Journey#add-info-to-existing-adventure-started---incomplete-must)
+5. [Delete an Adventure (Started - Incomplete) [Must]](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/4-User-Journey#delete-an-adventure-started---incomplete-must)
+
 # General Search [Must]
 
 
