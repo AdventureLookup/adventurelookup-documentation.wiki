@@ -1,8 +1,6 @@
-# API Documentation
-
 This is a preliminary proposal based on http://pastebin.com/5quWjita and is intended as a starting point for discussion and initial development.
 
-## User types
+# User types
 
 - **Visitor**: A person that is not logged in and is simply browsing the page.
 - **User**: A person that has created a user and logged in. No special requirements or pre-approval.
@@ -10,7 +8,7 @@ This is a preliminary proposal based on http://pastebin.com/5quWjita and is inte
 
 > Question: Should we have moderators or other user levels between *User* and *Administrator*?
 
-## Endpoints
+# Endpoints
 
 All endpoints follow the guidelines for a semantic web, with a verb (*GET, POST, PUT, DELETE*) and a URL. *GET* and *PUT* requests are idempotent (meaning they can be repeated with the same result) while *POST* and *DELETE* are not.
 
@@ -18,7 +16,7 @@ The endpoints also assume a fully front-end powered interface with pure JSON API
 
 In cases where multiple user authorization levels are mentioned it relates to whether you are editing things you have ownership over (your own user, your own added adventures, etc.) or other peoples things.
 
-### Basic pages
+## Basic pages
 
 | Method | Endpoint                        | Function        | Authorization |
 |--------|---------------------------------|-----------------|---------------|
@@ -37,7 +35,7 @@ In cases where multiple user authorization levels are mentioned it relates to wh
 | PUT    | /users/:userID:/                | Update user     | User / Admin  |
 | DELETE | /users/:userID:/                | Delete user     | User / Admin  |
 
-### Adventures
+## Adventures
 
 | Method | Endpoint                        | Function          | Authorization |
 |--------|---------------------------------|-------------------|---------------|
