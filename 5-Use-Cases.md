@@ -1,3 +1,5 @@
+1. [Use Case 2: Advanced Adventure Search](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/5-Use-Cases#use-case-2-advanced-adventure-search)
+
 # Use Case 2: Advanced Adventure Search
 
 **Core**
