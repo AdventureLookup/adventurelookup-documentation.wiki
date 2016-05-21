@@ -1,3 +1,5 @@
+1. [What systems do we intend to support?](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/Supported-Systems#what-systems-do-we-intend-to-support)
+
 # What systems do we intend to support?
 
 **Anything that might reasonably be useful to a DM running a fantasy game built on some version of the D&D rules.** Let’s break that down.
