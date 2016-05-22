@@ -20,6 +20,7 @@ _All Official Editions of D&D including…_
 * D&D 3 (including 3.5 and Pathfinder)
 * D&D 4
 * D&D 5
+* 13th Age
 * All third party content (Judge’s Guild, Paizo, etc…) for the above.
 
 **Homebrew content.** Must be something you can link to and download. Someone could create an entry for “this idea I had once,” but if there’s no corresponding PDF, it’s not useful. An officially published adventure can, at the very least, be found in the real world. “This idea I once had” cannot.
