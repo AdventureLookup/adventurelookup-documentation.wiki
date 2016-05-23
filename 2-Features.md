@@ -6,6 +6,7 @@
 # Must (be included upon release)
 
  - Basic search for Adventures across all fields such as monsters, setting, and level
+    - [Supported Systems](https://docs.google.com/document/d/1Y7zFNi7QKAFa3_deqd-Nbgrj1n70COsN4l38I67Dlgw/edit)
 
  - User Accounts
 
