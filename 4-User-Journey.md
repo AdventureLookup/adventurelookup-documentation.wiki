@@ -4,6 +4,10 @@
 4. [Add info to existing Adventure (Started - Incomplete) [Must]](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/4-User-Journey#add-info-to-existing-adventure-started---incomplete-must)
 5. [Delete an Adventure (Started - Incomplete) [Must]](https://github.com/AdventureLookup/adventurelookup-documentation/wiki/4-User-Journey#delete-an-adventure-started---incomplete-must)
 
+# Matt's Magical List of User Requirements
+
+[User Requirements](https://docs.google.com/spreadsheets/d/1pDyjWOUYMLoWqRAKcQ1nqUMUlnPNcB-Sbt4uGjxCBIg/edit#gid=0)
+
 # General Search [Must]
 
 
