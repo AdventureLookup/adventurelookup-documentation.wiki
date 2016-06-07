@@ -13,6 +13,8 @@ To do this, I propose a simple, uniform, JSON representation using a simple tree
 
 Where `op` is a string key for the operation name (such as "and", "phrase", "not", ...), and `val` is any child values (specific values depend on the type of the op. `and` takes an array of query nodes, `phrase` takes and array of strings, `not` takes a single query node). 
 
+*note:* This document is not concerned with specific operations as much as the mechanism for communicating any query in a normalized form.
+
 For example, a simple search for "keep on the" might result in the query:
 
 ```json:
