@@ -13,7 +13,7 @@ To do this, I propose a simple, uniform, JSON representation using a simple tree
 
 Where `op` is a string key for the operation name (such as "and", "phrase", "not", ...), and `val` is any child values (specific values depend on the type of the op. `and` takes an array of query nodes, `phrase` takes and array of strings, `not` takes a single query node). 
 
-*note:* This document is not concerned with specific operations as much as the mechanism for communicating any query in a normalized form.
+**NOTE:** This document is not concerned with specific operations as much as the mechanism for communicating any query in a normalized form.
 
 For example, a simple search for "keep on the" might result in the query:
 
@@ -89,7 +89,7 @@ Additional nodes may constrain the search a particular set of facets. Note that 
 
 ## Normalization
 
-As the UI is expected to provide rich autocompletion, the intent is that the phrase nodes in the tree will automatically be normalized based on autocompletion data, including the removal of stop words ("the", "a", "of", ...), sounds-alike matching (using double metaphone, and possible a stemmer such as the porter stemmer), and ideally also synonym matching ("illithid" and "mindflayer" both return the same phrase). 
+As the UI is expected to provide rich autocompletion, the intent is that the phrase nodes in the tree will automatically be normalized based on autocompletion data, including the removal of stop words ("the", "a", "of", ...), sounds-alike matching (using double metaphone, and possible a stemmer such as the porter stemmer), and ideally also synonym matching ("illithid" and "mindflayer" both return the same phrase). **NOTE:** The normalization via sounds-alike matching etc is to find the appropriate autocomplete match, not producing the resulting query terms. 
 
 This is to minimize the amount of work the server implementation has to do, and also improve the quality of results.
 
