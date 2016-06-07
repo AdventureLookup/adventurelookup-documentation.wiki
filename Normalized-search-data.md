@@ -133,7 +133,7 @@ def buildQuery(queryJson, facets=None):
     op = queryJson.op
 
     if op == "phrase":
-        return queryAllFields(queryJson.val)
+        return queryFields(queryJson.val, facets)
     if op == "and": 
         return buildQuery(queryJson.val[0], facets) & buildQuery(queryJson.val[1], facets)
     if op == "or": 
