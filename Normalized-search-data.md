@@ -96,7 +96,7 @@ This process is a key reason for the front end to use a single query format rega
 
 ## Backend implementation
 
-The following python/django pseudocode presents a possible implementation strategy for processing these queries. 
+The following python/django pseudocode presents a possible implementation strategy for processing these queries. (This code has not been executed so definitely contains bugs)
 
 ```python:
 from django.db.models import Q
@@ -129,6 +129,7 @@ def queryFields(phrase, facets):
                 q = q & queryField(word, facet) 
     return q
 
+# NOTE: and and or are likely not properly parenthesizing their sub queries
 def buildQuery(queryJson, facets=None):
     op = queryJson.op
 
