@@ -115,7 +115,7 @@ def queryField(word, facet):
     return Q(tags__facet__exact: facet, tags__value__icontains: word)
 
 def queryAllFields(word):
-    intrinsics = Q(dict(("%s__icontains" % val, word) for intrinsics.itervalues()))
+    intrinsics = Q(dict(("%s__icontains" % val, word) for intrinsic_facets.itervalues()))
     return intrinsics | Q(tag__value__icontains = word)
 
 def queryFields(phrase, facets): 
